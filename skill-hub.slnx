@@ -4,6 +4,9 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="SkillHub.Application/SkillHub.Application.csproj" />
+  <Project Path="SkillHub.Domain/SkillHub.Domain.csproj" />
+  <Project Path="SkillHub.Infrastructure/SkillHub.Infrastructure.csproj" />
   <Project Path="SkillHub.Presentation/SkillHub.Presentation.csproj">
     <Platform Solution="*|ARM64" Project="ARM64" />
     <Platform Solution="*|x64" Project="x64" />
