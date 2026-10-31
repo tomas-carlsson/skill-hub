@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SkillHub.Presentation (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "SkillHub.Presentation (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
